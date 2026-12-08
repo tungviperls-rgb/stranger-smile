@@ -24,9 +24,6 @@ def main():
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(SENTENCE + "\n")
-    # Local check copy next to this script.
-    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(SENTENCE + "\n")
     print(SENTENCE)
     print("characters:", len(SENTENCE))
 
